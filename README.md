@@ -38,7 +38,7 @@
 
 ### 💼 Featured Projects
 
- Note : this project is team collaborations
+Note: This project was developed as a team collaboration.
 - **Graduation Project (SumGenQ):** Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks. 
   - 🎥 **[Watch Demo](https://drive.google.com/file/d/1RUEPJphPlvxQ41Q2cECUiSDqZp5fVmXz/view)**
 
