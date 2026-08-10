@@ -1,15 +1,20 @@
 # Hi there 👋, I'm Noor Alain Almatari
 
 - 🔭 I’m an aspiring **AI & Data Engineer** and a graduate with a B.Sc. in Artificial Intelligence from Cairo University.
-- 🌱 I’m currently focused on data science, AI modeling, building robust machine learning pipelines .
+- 🌱 I’m currently focused on data science, AI modeling, and scalable data architectures.
 
+- 🔗 **Let's connect:** [LinkedIn Profile](https:www.linkedin.com/in/noor-alain-khaled-almatari) 
 
 ---
 
-### 🛠️ Languages & Tools
-
+### 🛠️ Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,sql,fastapi,cpp,pytorch,tensorflow,docker,git,github,vscode,linux,mysql,pandas,numpy" />
+  <img src="https://skillicons.dev/icons?i=python,sql,cpp" />
+</p>
+
+### 🧰 Tools & Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,pytorch,tensorflow,docker,git,github,vscode,mysql,pandas,numpy" />
 </p>
 
 ---
