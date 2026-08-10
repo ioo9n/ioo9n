@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there 👋, I'm Noor Alain Almatari
 
-<!--
-**ioo9n/ioo9n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m an aspiring **AI & Data Engineer** and a graduate with a B.Sc. in Artificial Intelligence from Cairo University.
+- 🌱 I’m currently focused on data science, AI modeling, building robust machine learning pipelines .
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Languages & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sql,fastapi,cpp,pytorch,tensorflow,docker,git,github,vscode,linux,mysql,pandas,numpy" />
+</p>
+
+---
+
+### 💼 Featured Projects
+
+- **[Mall Customer Segmentation](https://github.com/ioo9n/Mall_Customer_Segmentation):** Applied unsupervised machine learning algorithms (**K-Means** with the Elbow Method and **DBSCAN**) to segment customers based on annual income and spending score.
+- **Graduation Project (SumGenQ):** Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks.
+
+---
+
+### 📊 GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=ioo9n&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ioo9n&theme=radical" alt="GitHub Streak" />
+</p>
