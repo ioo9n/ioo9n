@@ -7,8 +7,6 @@
 
 ---
 
----
-
 ### 🛠️ Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,sql,cpp" />
@@ -24,15 +22,7 @@
 ### 💼 Featured Projects
 
 - **[Mall Customer Segmentation](https://github.com/ioo9n/Mall_Customer_Segmentation):** Applied unsupervised machine learning algorithms (**K-Means** with the Elbow Method and **DBSCAN**) to segment customers based on annual income and spending score.
-- **Graduation Project (SumGenQ):** Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks.
+- **Graduation Project (SumGenQ):** Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks. 
+  - 🎥 **[Watch Demo](https://drive.google.com/file/d/1RUEPJphPlvxQ41Q2cECUiSDqZp5fVmXz/view)**
 
 ---
-
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ioo9n&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ioo9n&theme=radical" alt="GitHub Streak" />
-</p>
