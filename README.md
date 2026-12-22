@@ -43,10 +43,5 @@
 * **[Handwritten Digit Recognition](https://github.com/ioo9n/handwritten-digit-recognition-tensorflow):** Built an MLP neural network using TensorFlow/Keras for the MNIST dataset.
 * **[Deep Learning Classifier](https://github.com/ioo9n/deep-learning-classifier):** End-to-end image classification project using CIFAR-10.
 
-### 💼 Featured Projects
-
-Note: This project was developed as a team collaboration.
-- **Graduation Project (SumGenQ):** Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks. 
-  - 🎥 **[Watch Demo](https://drive.google.com/file/d/1RUEPJphPlvxQ41Q2cECUiSDqZp5fVmXz/view)**
 
 ---
