@@ -20,8 +20,6 @@
 ---
 ### 💼 Featured Projects
 
-
----
 * [**Bank Marketing Prediction**](https://github.com/ioo9n/bank-marketing-prediction): Predicted term deposit subscriptions on imbalanced data using SMOTE, class weighting, classical ML models and a neural network.
 
 * Note: This project was developed as a team collaboration.
