@@ -22,8 +22,9 @@
 
 * [**Bank Marketing Prediction**](https://github.com/ioo9n/bank-marketing-prediction): Predicted term deposit subscriptions on imbalanced data using SMOTE, class weighting, classical ML models and a neural network.
 
-* Note: This project was developed as a team collaboration.
-- **Graduation Project (SumGenQ):** Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks. 
+
+- **Graduation Project (SumGenQ):** * Note: This project was developed as a team collaboration.
+-  Built a smart educational assistant web platform leveraging NLP models, RAG pipelines, and full-stack frameworks. 
   - 🎥 **[Watch Demo](https://drive.google.com/file/d/1RUEPJphPlvxQ41Q2cECUiSDqZp5fVmXz/view)**
 
 ### Data Analysis 
